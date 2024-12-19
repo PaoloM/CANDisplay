@@ -28,7 +28,7 @@
 #pragma GCC diagnostic ignored "-Wwrite-strings"
 
 #define SENSOR_TYPE "CANDISPLAY"     // type of sensor (keep it uppercase for display compatibility)
-#define VERSION     "0.3"            // firmware version
+#define VERSION     "0.4s"           // firmware version
 
 #define VALUE_COUNT 30
 
