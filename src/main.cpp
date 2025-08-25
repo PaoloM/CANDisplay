@@ -81,7 +81,6 @@ int WS2812_EXTRAPIXEL_1 = WS2812_NUMPIXELS + 1;            // optional
 int WS2812_EXTRAPIXEL_2 = WS2812_NUMPIXELS + 2;            // optional
 int WS2812_EXTRAPIXEL_3 = WS2812_NUMPIXELS + 3;            // optional
 
-// TODO: add global variables here
 int addr = 0;
 int currentDisplay = 0;
 
